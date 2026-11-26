@@ -7,15 +7,15 @@
 ### 👨‍💻 Software Engineer
 
 ### 🚀 Technologies & Tools
-- 🐹 Go | ⚙️ C++ | 🦀 Rust | 🐍 Python
-- 🖥️ Qt | ⚡ Actix Web
-- 📚 STL | 🚀 Boost | ⚡ Boost.Asio | 🔌 cURLpp
-- 🖥️ OpenGL | 🎨 Dear ImGui | 🎮 raylib
-- 🧪 Google Test | 🧪 Catch2
-- 🐘 PostgreSQL | 🔴 Redis
-- ☁️ AWS
-- 🛠️ Git | 📦 GitLab | 🏗️ CMake | 🔄 SVN
-- 🐳 Docker | ⚙️ Jenkins
+- ☁️ **Akamai Cloud** | AWS
+- 🐹 **Go** | 🐍 **Python** | ⚙️ C++ | 🦀 Rust
+- 🔗 gRPC | Flask | Qt | Actix Web
+- 📚 STL | Boost | Boost.Asio | cURLpp
+- 🐘 PostgreSQL | Redis
+- 🖥️ OpenGL | Dear ImGui | raylib
+- 🛠️ Git | GitLab | CMake | SVN
+- 🐳 Docker | Jenkins
+- 🧪 Google Test | Pytest
 
 ### 📫 How to Reach Me
 - 📧 Email: [kobylnyk.vladyslav@gmail.com](mailto:kobylnyk.vladyslav@gmail.com)
